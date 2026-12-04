@@ -19,9 +19,9 @@ public class HotbarSwapClient implements ClientModInitializer {
     public void onInitializeClient() {
         swapKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "key.hotbarswap.swap",
-                InputConstants.Type.KEYSYM,
+                InputConstants.Type.KEYBOARD,
                 InputConstants.KEY_LALT,
-                KeyMapping.Category.INVENTORY
+                KeyMapping.Category.MISC
         ));
 
         ClientTickEvents.END_CLIENT_TICK.register(client -> {

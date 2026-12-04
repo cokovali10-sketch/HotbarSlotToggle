@@ -6,7 +6,7 @@
 
 # Hotbar Slot Toggle (5/8)
 
-[![Fabric](https://img.shields.io/badge/Fabric-26.2-d8b400)](https://fabricmc.net/)
+[![Fabric](https://img.shields.io/badge/Fabric-26.3-d8b400)](https://fabricmc.net/)
 [![Java](https://img.shields.io/badge/Java-25-orange?logo=openjdk&logoColor=white)](https://adoptium.net/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
@@ -32,7 +32,7 @@
 
 ## Установка
 
-1. Установите **Fabric Loader** и **Fabric API** для Minecraft **26.2**.
+1. Установите **Fabric Loader** и **Fabric API** для Minecraft **26.3**.
 2. Положите `hotbarswap-1.0.0.jar` в `.minecraft/mods/`.
 3. Запустите игру. Мод работает и на серверах — устанавливать его на сервер не нужно.
 
@@ -47,9 +47,9 @@
 
 | Компонент | Версия |
 |---|---|
-| Minecraft | 26.2 |
+| Minecraft | 26.3 |
 | Fabric Loader | ≥ 0.19.5 |
-| Fabric API | любая для 26.2 |
+| Fabric API | любая для 26.3 |
 | Java | 25 |
 
 Конфликтов с другими HUD/инвентарными модами нет: мод не миксинится в инвентарь,
